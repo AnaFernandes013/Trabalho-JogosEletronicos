@@ -1,4 +1,4 @@
-<footer class="mt-5 py-4 footer" style="background-color: #e3f2fd !important;" data-bs-theme="light">
+<footer class=" py-4 footer" style="background-color: #e3f2fd !important;" data-bs-theme="light">
  <div class="container text-center">
 
   <div class="mb-2">

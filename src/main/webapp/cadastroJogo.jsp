@@ -1,12 +1,10 @@
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <%if (session.getAttribute("usuarioLogado") == null) {response.sendRedirect("erro.jsp");return;}%>
 <%if (session.getAttribute("usuarioLogado") != null) {
 %><c:import url="/includes/headerLogin.jsp"/><%
 } else {
 %><c:import url="/includes/header.jsp"/><%}%>
-
-<link rel="stylesheet" href="./css/login.css">
         <div class="container">
             <h3 class="text-center mb-4">Cadastro de jogos</h3>
 
@@ -38,6 +36,7 @@
 
                         <select name="genero" class="form-select mb-2">
                             <option value="">Selecione o genêro</option>
+                            <option value="terror">Terror</option>
                             <option value="acao">Ação</option>
                             <option value="aventura">Aventura</option>
                             <option value="rpg">RPG</option>
@@ -56,6 +55,7 @@
 
                         <select name="plataforma" class="form-select mb-2">
                             <option value="">Selecione a plataforma</option>
+                            <option value="multiplataforma">Multiplataforma</option>
                             <option value="pc">PC</option>
                             <option value="playstation">Playstation</option>
                             <option value="xbox">Xbox</option>

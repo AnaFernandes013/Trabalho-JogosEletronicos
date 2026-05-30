@@ -1,7 +1,9 @@
 html, body {
-    height: 100%;
+    all: unset;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Orbitron', sans-serif;
 }
-
 body {
     display: flex;
     flex-direction: column;

@@ -17,8 +17,8 @@
 
 <c:remove var="sucessoJogo" scope="session"/>
 <div class="container">
-    <div class="container-form">
-        <h3 class="text-center mb-4">Cadastro de jogos</h3>
+
+        <h3 class="text-center mb-4">Editar de jogos</h3>
 
         <form action="editar_jogo" method="post" enctype="multipart/form-data">
             <div class="row">
@@ -43,6 +43,7 @@
 
                         <select name="novoGenero" class="form-select mb-2">
                             <option value="">Selecione o genêro</option>
+                            <option value="terror" ${jogo.genero == 'terror' ? 'selected' : ''}>Terror</option>
                             <option value="acao" ${jogo.genero == 'acao' ? 'selected' : ''}>Ação</option>
                             <option value="aventura" ${jogo.genero == 'aventura' ? 'selected' : ''}>Aventura</option>
                             <option value="rpg" ${jogo.genero == 'rpg' ? 'selected' : ''}>RPG</option>
@@ -58,6 +59,7 @@
 
                         <select name="novoPlataforma" class="form-select mb-2">
                             <option value="">Selecione o genêro</option>
+                            <option value="multiplataforma" ${jogo.plataforma == 'multiplataforma' ? 'selected' : ''}>Multiplataforma</option>
                             <option value="pc" ${jogo.plataforma == 'pc' ? 'selected' : ''}>Pc</option>
                             <option value="playstation" ${jogo.plataforma == 'playstation' ? 'selected' : ''}>Playstation</option>
                             <option value="xbox" ${jogo.plataforma == 'xbox' ? 'selected' : ''}>Xbox</option>
@@ -81,6 +83,6 @@
 
             </div>
         </form>
-    </div>
+    <br>
 </div>
 <c:import url="/includes/footer.jsp"/>

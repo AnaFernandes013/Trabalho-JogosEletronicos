@@ -1,4 +1,4 @@
-package br.edu.ifsp;
+package br.edu.ifsp.model;
 
 import java.io.Serializable;
 
@@ -11,7 +11,7 @@ public class Comentario implements Serializable {
     private Usuario usuario;
     private Jogo jogo;
 
-    public Comentario(String texto, Usuario usuario, Jogo jogo) {
+    public Comentario(String texto, Usuario usuario, Jogo jogo, int id) {
         this.id = ++id_atual;
         this.texto = texto;
         this.usuario = usuario;

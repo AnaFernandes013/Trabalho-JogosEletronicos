@@ -1,4 +1,3 @@
-
 <web-app>
   <display-name>Archetype Created Web Application</display-name>
 
@@ -6,6 +5,7 @@
     <error-code>404</error-code>
     <location>/error.html</location>
   </error-page>
+
   <error-page>
     <exception-type>java.lang.Exception</exception-type>
     <location>/erro.html</location>

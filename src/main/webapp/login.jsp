@@ -13,7 +13,7 @@
 </c:if>
 
 <c:remove var="sucessoCadastro" scope="session"/>
-<link rel="stylesheet" href="./css/login.css">
+
 <section class="vh-100 gradient-custom">
     <div class="container py-5 h-100">
         <div class="row d-flex justify-content-center align-items-center h-100">

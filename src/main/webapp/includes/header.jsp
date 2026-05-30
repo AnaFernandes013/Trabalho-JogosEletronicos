@@ -1,14 +1,14 @@
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <!DOCTYPE HTML>
 <html lang="pt-br">
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Trabaio</title>
-      <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-     <link rel="stylesheet" href="./css/estilos.css">
-  </head>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
 <body>
 
 <nav class="navbar navbar-expand-lg bg-body-tertiary" style="background-color: #e3f2fd !important;" data-bs-theme="light">
@@ -36,14 +36,14 @@
         </div>
     </div>
 </nav>
-   <c:if test="${!empty listaMensagens}">
-       <div class="alert alert-danger" role="alert">
-           <ul class="list-group">
-               <c:forEach var="msg" items="${listaMensagens}">
-                   <li>${msg}</li>
-               </c:forEach>
-           </ul>
-       </div>
-   </c:if>
+<c:if test="${!empty listaMensagens}">
+<div class="alert alert-danger" role="alert">
+    <ul class="list-group">
+        <c:forEach var="msg" items="${listaMensagens}">
+            <li>${msg}</li>
+        </c:forEach>
+    </ul>
+</div>
+</c:if>
 
 
